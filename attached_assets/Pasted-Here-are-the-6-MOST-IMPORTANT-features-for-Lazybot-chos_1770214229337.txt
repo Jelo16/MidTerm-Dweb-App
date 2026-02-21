@@ -1,0 +1,125 @@
+Here are the 6 MOST IMPORTANT features for Lazybot, chosen based on highest impact for students, practicality, and usefulness for both students and teachers (without overcomplicating the system):
+
+⭐ Top 6 Core Features of Lazybot
+
+1️⃣ Intelligent Assignment Coach (Auto Feedback)
+
+Directly improves student learning habits 
+
+Teaches how to improve, not just grades
+
+Key functions
+
+Reads uploaded assignments
+
+Identifies strengths, weaknesses, and gaps
+
+Gives clear recommendations
+
+Estimates grade using a rubric
+
+📌 Highest academic value feature
+
+2️⃣ Exam Question
+
+Targets the biggest student anxiety: exams
+
+Encourages smart reviewing, not cramming
+
+Key functions
+
+Reads uploaded modules
+
+Generates:
+
+Identification
+
+Matching
+
+Situational questions
+
+Explains correct answers
+
+Personalized practice exams
+
+📌 High student adoption feature
+
+3️⃣ Smart Academic File Manager
+
+Solves daily student problems
+
+Prevents lost or late submissions
+
+Key functions
+
+Auto-organizes files by subject
+
+Removes duplicate & outdated files
+
+Standardizes file naming
+
+Detects missing requirements
+
+📌 Practical & always useful
+
+4️⃣ Auto Study Planner
+
+Many students fail due to poor time management
+
+Helps lazy or overwhelmed students stay on track
+
+Key functions
+
+Reads syllabus & deadlines
+
+Creates adaptive study schedules
+
+Exam countdown & reminders
+
+Auto-adjusts missed tasks
+
+📌 Behavior-changing feature
+
+5️⃣ Academic Health Monitor
+
+Prevents failure before it happens
+
+Supports mental & academic wellness
+
+Key functions
+
+Tracks performance trends
+
+Flags at-risk subjects early
+
+Suggests actions to recover
+
+Visual progress dashboard
+
+📌 Early-warning system
+
+6️⃣ Smart Scoreboard (Motivation System)
+
+Motivation keeps students consistent
+
+Focuses on improvement, not competition
+
+Key functions
+
+Progress-based ranking
+
+Achievement badges
+
+Private & public modes
+
+Study & submission streaks
+
+📌 Keeps students engaged long-term
+
+🏆 Why These 6 Were Chosen
+
+✔ Directly affect grades
+✔ Encourage good study habits
+✔ Easy to justify academically
+✔ Realistic to develop as a project
+✔ High student demand
